@@ -1,0 +1,68 @@
+{% extends "base.html" %}
+{% block title %} {% endblock %}
+
+{% block extra_css %}
+<link rel="stylesheet" href="{{ url_for('static', filename='admin.css') }}">
+{% endblock %}
+
+{% block content %}
+
+<!-- Navbar -->
+<nav class="navbar navbar-expand-lg">
+    <div class="container-fluid">
+      <a class="navbar-brand" href="#">Admin Dashboard</a>
+      <div class="d-flex">
+        <a href="{{ url_for('admin_logout') }}" class="btn logout-btn">Logout</a>
+      </div>
+    </div>
+  </nav>
+
+  
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg">
+    <div class="container-fluid">
+      <a class="navbar-brand" href="#">🧺 AquaClean Admin Panel</a>
+      <div class="navbar-nav ms-auto">
+        <a class="nav-link" href="{{ url_for('manage_admins') }}">Manage Admins</a>
+        <a class="nav-link" href="{{ url_for('manage_bookings') }}">Manage Bookings</a>
+        <a class="nav-link" href="{{ url_for('admin_logout') }}">Logout</a>
+      </div>
+    </div>
+  </nav>
+    <div class="table-responsive">
+      <table class="table table-hover table-bordered align-middle">
+        <thead class="table-primary">
+          <tr>
+            <th>ID</th>
+            <th>Full Name</th>
+            <th>Phone</th>
+            <th>Email</th>
+            <th>Pickup Location</th>
+            <th>Pickup Time</th>
+            <th>Additional Info</th>
+            <th>Created At</th>
+          </tr>
+        </thead>
+        <tbody>
+          {% for booking in bookings %}
+          <tr>
+            <td>{{ booking[0] }}</td>
+            <td>{{ booking[1] }}</td>
+            <td>{{ booking[2] }}</td>
+            <td>{{ booking[3] }}</td>
+            <td>{{ booking[4] }}</td>
+            <td>{{ booking[5] }}</td>
+            <td>{{ booking[6] }}</td>
+            <td>{{ booking[7] }}</td>
+          </tr>
+          {% else %}
+          <tr>
+            <td colspan="8" class="text-center text-muted">No bookings yet.</td>
+          </tr>
+          {% endfor %}
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+{% endblock %}

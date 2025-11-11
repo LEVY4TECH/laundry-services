@@ -1,0 +1,71 @@
+/* Services Section */
+.services {
+    text-align: center;
+    padding: 80px 50px;
+    background-color: #f8fcff;
+  }
+  
+  .services h1 {
+    color: #007bff;
+    font-size: 2rem;
+    margin-bottom: 10px;
+  }
+  
+  .services p {
+    color: #555;
+    font-size: 1.1rem;
+    margin-bottom: 50px;
+  }
+  
+  .services-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 30px;
+    margin-bottom: 60px;
+  }
+  
+  .service-card {
+    background: #fff;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    transition: transform 0.3s ease;
+  }
+  .service-card:hover {
+    transform: translateY(-8px);
+  }
+  
+  .service-card i {
+    font-size: 2.5rem;
+    color: #007bff;
+    margin-bottom: 15px;
+  }
+  
+  .service-card h3 {
+    color: #333;
+    margin-bottom: 10px;
+    font-size: 1.3rem;
+  }
+  
+  .service-card p {
+    color: #666;
+    font-size: 0.95rem;
+  }
+  
+  .book-now-container {
+    text-align: center;
+  }
+  
+  .book-now-container .btn-dark {
+    padding: 12px 30px;
+    border-radius: 25px;
+    font-weight: 500;
+    background-color: #007bff;
+    color: white;
+    text-decoration: none;
+    transition: background-color 0.3s ease;
+  }
+  .book-now-container .btn-dark:hover {
+    background-color: #005dc1;
+  }
+  

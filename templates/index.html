@@ -1,0 +1,24 @@
+{% extends "base.html" %}
+{% block title %} {% endblock %}
+
+{% block extra_css %}
+<link rel="stylesheet" href="{{ url_for('static', filename='index.css') }}">
+{% endblock %}
+
+{% block content %}
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Clean Clothes, Fresh Start</h1>
+            <p>We make laundry effortless. Book a pickup today and enjoy clean, fresh clothes delivered right to your
+                door.</p>
+            <div class="hero-buttons">
+                <a href="/services" class="btn btn-light">Our Services</a>
+                <a href="/bookings" class="btn btn-dark">Book Now</a>
+            </div>
+        </div>
+    </section>
+
+    
+{% endblock %}

@@ -1,0 +1,55 @@
+{% extends "base.html" %}
+{% block title %}  {% endblock %}
+
+{% block extra_css %}
+<link rel="stylesheet" href="{{ url_for('static', filename='services.css') }}">
+{% endblock %}
+
+{% block content %}
+
+ <!-- Services Section -->
+ <section class="services">
+    <h1>Our Laundry Services</h1>
+    <p>We handle your clothes with care, ensuring freshness and cleanliness every time.</p>
+
+    <div class="services-container">
+
+      <div class="service-card">
+        <i class="fas fa-tshirt"></i>
+        <h3>Washing & Folding</h3>
+        <p>Get your clothes washed, dried, and neatly folded — ready to wear!</p>
+      </div>
+
+      <div class="service-card">
+        <i class="fas fa-jug-detergent"></i>
+        <h3>Dry Cleaning</h3>
+        <p>Professional dry cleaning for delicate fabrics and special garments.</p>
+      </div>
+
+      <div class="service-card">
+        <i class="fas fa-iron"></i>
+        <h3>Ironing & Pressing</h3>
+        <p>Perfectly pressed clothes for a crisp, confident look every day.</p>
+      </div>
+
+      <div class="service-card">
+        <i class="fas fa-truck-pickup"></i>
+        <h3>Pickup & Delivery</h3>
+        <p>We pick up and deliver your laundry right at your doorstep.</p>
+      </div>
+
+      <div class="service-card">
+        <i class="fas fa-building"></i>
+        <h3>Commercial Laundry</h3>
+        <p>Reliable laundry services for hotels, restaurants, and offices.</p>
+      </div>
+
+    </div>
+
+    <!-- Book Now Button -->
+    <div class="book-now-container">
+      <a href="/bookings" class="btn btn-dark">BOOK NOW</a>
+    </div>
+  </section>
+  
+{% endblock %}

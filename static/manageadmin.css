@@ -1,0 +1,43 @@
+
+  .card {
+    border: none;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    background: #ffffff;
+    padding: 25px;
+  }
+
+  .btn-approve {
+    background-color: #198754;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    padding: 6px 12px;
+    transition: 0.3s;
+  }
+
+  .btn-approve:hover {
+    background-color: #157347;
+  }
+
+  .btn-reject {
+    background-color: #dc3545;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    padding: 6px 12px;
+    transition: 0.3s;
+  }
+
+  .btn-reject:hover {
+    background-color: #b02a37;
+  }
+
+  .table {
+    border-radius: 10px;
+    overflow: hidden;
+  }
+
+  h3 {
+    color: #007bff;
+  }
